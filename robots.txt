@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biibamaru.github.io/sitemap.xml
