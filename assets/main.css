@@ -21,7 +21,7 @@
 /* Ver.1.2: episode cards and first-party sharing controls. */
 .episode-list{margin-top:1rem}
 .episode-list .episode-copy{padding:1rem 1.3rem 1.3rem}
-.episode-list img{aspect-ratio:16/9;object-position:50% 55%}
+.episode-list img{aspect-ratio:16/9;min-height:15rem;object-fit:contain;object-position:center;background:var(--cream)}
 [data-share] button{font-family:inherit;cursor:pointer}
 [data-share] button[hidden]{display:none}
 [data-share] button:focus-visible{outline:3px solid var(--pink-ink);outline-offset:4px}
