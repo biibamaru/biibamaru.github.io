@@ -1,0 +1,52 @@
+.sticker-launch-thumb {
+  display: block;
+  max-width: 16rem;
+  margin: .9rem 0;
+}
+.sticker-launch-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .9rem;
+  background: #fff8ed;
+}
+.sticker-launch {
+  display: grid;
+  grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr);
+  gap: clamp(1rem,4vw,2.5rem);
+  align-items: center;
+}
+.sticker-launch figure {
+  margin: 0;
+}
+.sticker-launch figcaption {
+  margin-top: .55rem;
+  font-size: .9rem;
+}
+.sticker-launch-details {
+  margin-block: 1.1rem 0;
+}
+.sticker-launch-details div {
+  display: grid;
+  gap: .25rem;
+  grid-template-columns: minmax(0,9rem) minmax(0,1fr);
+  margin-block: .45rem;
+}
+.sticker-launch-details dt {
+  font-weight: 700;
+}
+.sticker-launch-details dd {
+  margin: 0;
+}
+@media(max-width: 700px) {
+  .sticker-launch {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .sticker-launch-thumb {
+    max-width: 14rem;
+  }
+  .sticker-launch-details div {
+    grid-template-columns: minmax(0,1fr);
+    gap: 0;
+  }
+}
