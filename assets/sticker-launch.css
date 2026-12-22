@@ -50,3 +50,6 @@
     gap: 0;
   }
 }
+
+/* Vol.3: preserve the original 240px official product image. */
+.sticker-vol3-art { max-width: 240px; margin-inline: auto; }

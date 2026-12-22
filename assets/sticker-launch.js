@@ -2,7 +2,7 @@
   'use strict';
   // Never send preview traffic; obey the existing consent state.
   if (location.origin !== 'https://biibamaru.github.io') return;
-  document.querySelectorAll('a[data-line-store="vol1"], a[data-line-store="vol2"]').forEach(link => {
+  document.querySelectorAll('a[data-line-store="vol1"], a[data-line-store="vol2"], a[data-line-store="vol3"]').forEach(link => {
     link.addEventListener('click', () => {
       try {
         const id = window.BIIBAMARU_GA4_ID;
